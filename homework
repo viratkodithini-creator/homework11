@@ -1,0 +1,7 @@
+def calculate_power(base, power):
+    return base ** power
+
+num = int(input("Enter the number: "))
+n = int(input("Enter the power: "))
+
+print("Result:", calculate_power(num, n))
